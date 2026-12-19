@@ -3,576 +3,353 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdul Sheikh | Robotics &amp; Engineering Portfolio</title>
-<meta name="description" content="Engineering portfolio of Abdul Sheikh: quadrupedal robots, hexapods, PS2 controlled and self driving cars, prosthetic leg, CAD in Fusion 360 and SolidWorks, Met First Creates at TMU, FTC and Peel Skills robots.">
+<title>Abdul Sheikh — Robotics Engineer</title>
+<meta name="description" content="Robotics portfolio of Abdul Sheikh: quadrupedal robots, hexapod, self driving cars, prosthetic leg, CAD, Met First Creates at TMU.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#ffffff; --bg2:#eef6fd; --card:#ffffff; --card2:#e0eefb;
-    --line:#d7e9f8; --ink:#0e2a47; --muted:#4d6a86; --accent:#0b6bcb; --accent2:#1e90ff;
-    --radius:18px; --maxw:1240px; --side:5%;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',system-ui,sans-serif;}
+  :root{--bg:#faf7f2;--panel:#ffffff;--panel2:#f3ede3;--line:#e3d9c8;--ink:#1c1a17;--muted:#6b6257;--accent:#0b6bcb;--accent2:#1e90ff;}
+  *{margin:0;padding:0;box-sizing:border-box;}
   html{scroll-behavior:smooth;}
-  body{background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;}
-  img{max-width:100%;display:block;}
+  body{background:var(--bg);color:var(--ink);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.6;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
   a{color:var(--accent);}
-  section{padding:5rem var(--side);}
-  .wrap{max-width:var(--maxw);margin:0 auto;}
-  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:rgba(56,189,248,.1);border:1px solid var(--line);color:var(--accent);font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.45rem .9rem;border-radius:999px;}
-  .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);}
-  .section-title{font-size:2.4rem;font-weight:800;letter-spacing:-.5px;line-height:1.15;margin:1rem 0 .75rem;}
-  .section-sub{color:var(--muted);font-size:1.05rem;max-width:760px;}
-  header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
-  .header-in{max-width:var(--maxw);margin:0 auto;padding:1rem var(--side);display:flex;justify-content:space-between;align-items:center;gap:1rem;}
-  .logo{display:flex;align-items:center;gap:.65rem;text-decoration:none;color:var(--ink);}
-  .logo-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--accent2),var(--accent));display:grid;place-items:center;font-weight:800;color:#fff;flex-shrink:0;}
-  .logo-text{font-size:1.3rem;font-weight:800;letter-spacing:-.5px;line-height:1;}
-  .logo-text span{color:var(--accent);}
-  .logo-tag{font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
-  nav.main{display:flex;align-items:center;gap:1.8rem;}
-  nav.main a{color:var(--ink);text-decoration:none;font-weight:500;}
-  nav.main a:hover{color:var(--accent);}
-  .btn{display:inline-block;padding:.85rem 1.8rem;background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;font-weight:600;border-radius:12px;text-decoration:none;border:none;cursor:pointer;transition:transform .2s;}
-  .btn:hover{transform:translateY(-2px);}
-  .btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--line);}
-  .btn.ghost:hover{border-color:var(--accent);}
-  .nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:.4rem;}
-  .nav-toggle span{display:block;width:26px;height:3px;background:var(--ink);border-radius:3px;margin:5px 0;}
-  .hero{padding:5.5rem var(--side) 4.5rem;background:
-    linear-gradient(rgba(56,189,248,.07) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(56,189,248,.07) 1px,transparent 1px),
-    linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%);
-    background-size:44px 44px,44px 44px,100% 100%;}
-  .hero-grid{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center;}
-  .hero h1{font-size:3.6rem;font-weight:800;line-height:1.08;letter-spacing:-1px;margin:1.2rem 0 1.1rem;}
-  .hero h1 .grad{background:linear-gradient(90deg,var(--accent),#38bdf8);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
-  .hero p.lead{color:var(--muted);font-size:1.15rem;max-width:620px;}
-  .hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;margin:2rem 0;}
-  .hero-img .frame{border-radius:24px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--card);}
-  .hero-img .frame img{width:100%;height:100%;object-fit:cover;}
-  .stats{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2.6rem var(--side);}
-  .stats-grid{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center;}
-  .stat .num{font-size:2.3rem;font-weight:800;color:var(--accent);line-height:1;}
-  .stat .lbl{color:var(--muted);font-weight:500;margin-top:.45rem;}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:3rem;}
-  .grid.two{grid-template-columns:repeat(2,1fr);}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(11,107,203,.08);transition:transform .3s,border-color .3s,box-shadow .3s;}
-  .card:hover{transform:translateY(-6px);border-color:#38bdf8;box-shadow:0 18px 45px rgba(11,107,203,.14);}
-  .card-img{aspect-ratio:16/10;overflow:hidden;background:var(--card2);}
-  .card-img img{width:100%;height:100%;object-fit:cover;}
-  .card-body{padding:1.6rem;display:flex;flex-direction:column;flex:1;}
-  .card-body h3{font-size:1.3rem;font-weight:700;margin-bottom:.5rem;}
-  .card-body p{color:var(--muted);font-size:.98rem;}
-  .tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem;}
-  .tag{font-family:'JetBrains Mono',monospace;font-size:.74rem;background:rgba(56,189,248,.1);border:1px solid var(--line);color:var(--accent);padding:.28rem .65rem;border-radius:999px;}
-  .spec{margin-top:1rem;border-top:1px solid var(--line);padding-top:.9rem;font-size:.92rem;color:var(--muted);}
-  .spec li{list-style:none;padding:.22rem 0;}
-  .spec b{color:var(--ink);font-weight:600;}
-  .alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
-  .feature{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center;margin-top:3rem;}
-  .feature .frame{border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--card);}
-  .feature .frame img{width:100%;height:100%;object-fit:cover;}
-  .feature h3{font-size:1.8rem;font-weight:800;margin-bottom:.7rem;}
-  .feature p{color:var(--muted);margin-bottom:1rem;}
-  .init-list{display:grid;gap:1rem;margin-top:1.4rem;}
-  .init{background:#ffffff;box-shadow:0 8px 24px rgba(11,107,203,.06);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.4rem;}
-  .init h4{font-size:1.1rem;margin-bottom:.3rem;}
-  .init h4 span{color:var(--accent);}
-  .init p{color:var(--muted);font-size:.96rem;margin:0;}
-  .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;margin-top:3rem;}
-  .skill{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:0 8px 24px rgba(11,107,203,.08);}
-  .skill h3{font-size:1.1rem;margin-bottom:.8rem;color:var(--accent);}
-  .skill ul{list-style:none;}
-  .skill li{color:var(--muted);padding:.28rem 0;font-size:.96rem;}
-  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem;}
-  .gallery figure{border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1;background:var(--card);}
-  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .3s;}
-  .gallery figure:hover img{transform:scale(1.05);}
-  .contact{text-align:center;}
-  .contact .section-sub{margin:0 auto;}
-  footer{border-top:1px solid var(--line);padding:2.4rem var(--side);color:var(--muted);font-size:.92rem;}
-  .footer-in{max-width:var(--maxw);margin:0 auto;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
-  @media(max-width:1024px){
-    .grid,.skills-grid{grid-template-columns:repeat(2,1fr);}
-    .gallery{grid-template-columns:repeat(3,1fr);}
-    .hero-grid,.feature{grid-template-columns:1fr;}
-  }
-  @media(max-width:680px){
-    nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg2);flex-direction:column;padding:1.2rem var(--side);border-bottom:1px solid var(--line);align-items:flex-start;}
-    nav.main.open{display:flex;}
-    .nav-toggle{display:block;}
-    .grid,.grid.two,.skills-grid,.stats-grid{grid-template-columns:1fr;}
-    .gallery{grid-template-columns:repeat(2,1fr);}
-    .hero h1{font-size:2.5rem;}
-    .section-title{font-size:1.9rem;}
-  }
+  header{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  .bar{max-width:1300px;margin:0 auto;padding:1rem 5%;display:flex;justify-content:space-between;align-items:center;}
+  .brand{font-weight:700;font-size:1.15rem;letter-spacing:.02em;color:var(--ink);text-decoration:none;}
+  .brand em{color:var(--accent);font-style:normal;}
+  nav{display:flex;gap:1.6rem;}
+  nav a{color:var(--muted);text-decoration:none;font-size:.95rem;}
+  nav a:hover{color:var(--accent);}
+  .hero{max-width:1300px;margin:0 auto;padding:6rem 5% 4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:3.5rem;align-items:center;}
+  .kicker{font-family:'IBM Plex Mono',monospace;color:var(--accent);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;}
+  .hero h1{font-size:4.2rem;line-height:1.02;letter-spacing:-.02em;margin:1rem 0;}
+  .hero h1 span{color:var(--accent);}
+  .hero p{color:var(--muted);font-size:1.12rem;max-width:600px;}
+  .hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line);filter:saturate(1.05);}
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .strip-in{max-width:1300px;margin:0 auto;padding:1.4rem 5%;display:flex;gap:3rem;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:.9rem;color:var(--muted);}
+  .strip-in b{color:var(--ink);font-size:1.3rem;display:block;font-family:'Space Grotesk',sans-serif;}
+  section{max-width:1300px;margin:0 auto;padding:4.5rem 5% 1rem;}
+  .sec-head{display:flex;align-items:baseline;gap:1.2rem;border-bottom:2px solid var(--accent);padding-bottom:.8rem;margin-bottom:2.2rem;}
+  .sec-head .no{font-family:'IBM Plex Mono',monospace;color:var(--accent);}
+  .sec-head h2{font-size:2.1rem;letter-spacing:-.01em;}
+  .sec-head p{color:var(--muted);margin-left:auto;max-width:420px;font-size:.95rem;text-align:right;}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{background:var(--panel);border:1px solid var(--line);box-shadow:0 6px 20px rgba(60,45,20,.07);cursor:pointer;text-align:left;color:var(--ink);font-family:inherit;padding:0;transition:border-color .2s,transform .2s;}
+  .card:hover{border-color:var(--accent);transform:translateY(-4px);}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;}
+  .card .body{padding:1.2rem 1.3rem 1.4rem;}
+  .card .cat{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);}
+  .card h3{font-size:1.25rem;margin:.35rem 0 .45rem;}
+  .card p{color:var(--muted);font-size:.94rem;}
+  .card .more{display:inline-block;margin-top:.9rem;font-family:'IBM Plex Mono',monospace;font-size:.82rem;color:var(--accent2);}
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;}
+  .gallery img{width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--line);cursor:pointer;transition:border-color .2s;}
+  .gallery img:hover{border-color:var(--accent);}
+  .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;}
+  .skill{border:1px solid var(--line);background:var(--panel);padding:1.5rem;}
+  .skill h3{color:var(--accent);font-size:1rem;font-family:'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.9rem;}
+  .skill li{list-style:none;color:var(--muted);padding:.3rem 0;border-bottom:1px dashed var(--line);font-size:.95rem;}
+  .skill li:last-child{border-bottom:none;}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:3rem;}
+  .about p{color:var(--muted);font-size:1.05rem;margin-bottom:1.1rem;}
+  .roles{display:grid;gap:1rem;}
+  .role{border-left:3px solid var(--accent);background:var(--panel);padding:1.1rem 1.3rem;}
+  .role h3{font-size:1.1rem;}
+  .role h3 span{color:var(--accent);font-family:'IBM Plex Mono',monospace;font-size:.8rem;margin-left:.6rem;}
+  .role p{color:var(--muted);font-size:.95rem;}
+  footer{border-top:1px solid var(--line);margin-top:5rem;}
+  .foot{max-width:1300px;margin:0 auto;padding:2.4rem 5%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--muted);font-size:.92rem;}
+  /* Modal */
+  .overlay{position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:100;display:none;align-items:center;justify-content:center;padding:1.2rem;}
+  .overlay.open{display:flex;}
+  .modal{background:var(--panel);border:1px solid var(--line);max-width:860px;width:100%;max-height:90vh;overflow:auto;}
+  .modal img{width:100%;max-height:46vh;object-fit:cover;display:block;}
+  .modal .body{padding:1.8rem 2rem 2.2rem;}
+  .modal .cat{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);}
+  .modal h3{font-size:1.9rem;margin:.4rem 0 .8rem;}
+  .modal p{color:var(--muted);margin-bottom:1rem;}
+  .specs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 2rem;margin:1.2rem 0;}
+  .specs div{border-bottom:1px dashed var(--line);padding:.45rem 0;font-size:.95rem;color:var(--muted);}
+  .specs b{color:var(--ink);display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;}
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:.75rem;border:1px solid var(--line);color:var(--accent2);padding:.3rem .7rem;}
+  .close{position:sticky;top:0;float:right;background:var(--accent);color:#fff;border:none;font-size:1.1rem;font-weight:700;width:44px;height:44px;cursor:pointer;z-index:2;}
+  @media(max-width:1000px){.grid,.skills{grid-template-columns:repeat(2,1fr);}.gallery{grid-template-columns:repeat(3,1fr);}.hero,.about{grid-template-columns:1fr;}.hero h1{font-size:3rem;}.sec-head p{display:none;}}
+  @media(max-width:620px){.grid,.skills{grid-template-columns:1fr;}.gallery{grid-template-columns:repeat(2,1fr);}nav{display:none;}.specs{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="header-in">
-    <a class="logo" href="#top">
-      <span class="logo-mark">A</span>
-      <span>
-        <span class="logo-text">Abdul <span>Sheikh</span></span><br>
-        <span class="logo-tag">Robotics &amp; Engineering</span>
-      </span>
-    </a>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="main">
-      <a href="#about">About</a>
-      <a href="#quadrupeds">Quadrupeds</a>
+  <div class="bar">
+    <a class="brand" href="#top">ABDUL<em>.</em>SHEIKH</a>
+    <nav>
+      <a href="#legged">Legged Robots</a>
       <a href="#cars">Cars</a>
-      <a href="#projects">Projects</a>
+      <a href="#machines">Machines</a>
       <a href="#cad">CAD</a>
       <a href="#teams">Teams</a>
-      <a href="#skills">Skills</a>
+      <a href="#gallery">Gallery</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <div class="hero" id="top">
-  <div class="hero-grid">
-    <div>
-      <span class="eyebrow">Engineering Portfolio</span>
-      <h1>Welcome to<br>My <span class="grad">Portfolio</span></h1>
-      <p class="lead">I build and document robots. This site shares my enthusiasm for building and exploring DIY projects using various microcontrollers, including tutorials, designs, and ideas brought to life, from quadrupedal robots and hexapods to self driving cars and a prosthetic leg.</p>
-      <div class="hero-ctas">
-        <a class="btn" href="#quadrupeds">View Projects</a>
-        <a class="btn ghost" href="#contact">Get in Touch</a>
-      </div>
-    </div>
-    <div class="hero-img">
-      <div class="frame"><img src="images/hero.png" alt="Electronics and robotics build"></div>
-    </div>
+  <div>
+    <div class="kicker">// Robotics · Mechatronics · TMU</div>
+    <h1>Robotics &amp;<br><span>Mechatronics</span><br>Engineering</h1>
+    <p>Engineering student at Toronto Metropolitan University specializing in legged robotics, embedded systems, and electromechanical design. Executive member of the Met First Creates design team, founder of its Stage Two initiative, and founder of STEM Works. This portfolio documents my work across quadrupedal robots, autonomous vehicles, assistive technology, and CAD-driven prototyping. Select any project for full technical details.</p>
   </div>
+  <img src="hero.png" alt="Quadrupedal robot built with Met First Creates">
 </div>
 
-<div class="stats">
-  <div class="stats-grid">
-    <div class="stat"><div class="num">4+</div><div class="lbl">Quadrupedal Robots</div></div>
-    <div class="stat"><div class="num">5</div><div class="lbl">Robot Cars</div></div>
-    <div class="stat"><div class="num">3</div><div class="lbl">Team Initiatives Led</div></div>
-    <div class="stat"><div class="num">2025</div><div class="lbl">Met First Creates Executive</div></div>
-  </div>
-</div>
+<div class="strip"><div class="strip-in">
+  <span><b>4+</b>QUADRUPED GENERATIONS</span>
+  <span><b>18</b>SERVOS IN THE HEXAPOD</span>
+  <span><b>16</b>METAL GEAR SERVOS, MFC QUADRUPED</span>
+  <span><b>3</b>TEAM INITIATIVES LED</span>
+  <span><b>2025</b>MET FIRST CREATES EXECUTIVE</span>
+</div></div>
 
 <section id="about">
-  <div class="wrap">
-    <span class="eyebrow">About</span>
-    <h2 class="section-title">Building robots, documenting everything</h2>
-    <p class="section-sub">I am an engineering student at Toronto Metropolitan University (TMU) and an executive member of the Met First Creates design team, where I founded the Stage Two initiative and serve as technical lead for Take-Off. Outside the team, I design and build my own robots: legged robots that walk on servo and stepper motors, cars that drive themselves around obstacles, and machines that sense and react to the world. I also founded STEM Works, bringing hands-on robotics workshops to students ages 8 to 18 across Ontario.</p>
+  <div class="sec-head"><span class="no">00</span><h2>About</h2><p>Engineering student at Toronto Metropolitan University. Founder of STEM Works.</p></div>
+  <div class="about">
+    <div>
+      <p>I am an engineering student at Toronto Metropolitan University (TMU) and an executive member of the Met First Creates design team. Outside the team I design and build my own robots: legged robots that walk on servo and stepper motors, cars that drive themselves around obstacles, and machines that sense and react to the world.</p>
+      <p>I also founded STEM Works, bringing hands-on robotics and engineering workshops to students ages 8 to 18 across Ontario, led by university engineering students.</p>
+    </div>
+    <div class="roles">
+      <div class="role"><h3>Stage Two <span>FOUNDER</span></h3><p>Industry-level robots inspired by Boston Dynamics' Spot, currently a quadrupedal robot capable of completing a range of basic tasks.</p></div>
+      <div class="role"><h3>Take-Off <span>TECHNICAL LEAD</span></h3><p>A robotics competition where students form teams of 4 to 6 and build robots to compete in a predetermined game.</p></div>
+      <div class="role"><h3>Robot in 3 Days <span>RI3D</span></h3><p>Design and build a fully functional FRC-style robot within just three days.</p></div>
+    </div>
   </div>
 </section>
 
-<section id="quadrupeds" class="alt">
-  <div class="wrap">
-    <span class="eyebrow">Legged Robots</span>
-    <h2 class="section-title">Quadrupedal Robots</h2>
-    <p class="section-sub">Four generations of four-legged robots, each one solving the problems of the last: stronger servos, better power, smarter sensing, and bigger scale.</p>
-    <div class="grid">
-
-      <article class="card">
-        <div class="card-img"><img src="images/quadruped-mfc.png" alt="PVC frame quadrupedal robot built with Met First Creates"></div>
-        <div class="card-body">
-          <h3>Quadrupedal Robot, Met First Creates</h3>
-          <p>Built with help from Met First Creates, the TMU design team where I am a technical lead. Roughly 6 weeks to build, using 16 metal gear servos and two 20 volt drill batteries, programmed to work with an ESP32 and a PS4 controller.</p>
-          <div class="tags"><span class="tag">PVC Frame</span><span class="tag">TMU</span><span class="tag">Team Build</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/quadruped-v1.png" alt="Quadrupedal Robot V1"></div>
-        <div class="card-body">
-          <h3>Quadrupedal Robot V1</h3>
-          <p>My first successful quadrupedal robot. Twelve micro servos drive the legs, controlled by an Arduino Nano, with LEGO parts supporting the robot base.</p>
-          <ul class="spec">
-            <li><b>Motors:</b> 12 micro servos</li>
-            <li><b>Controller:</b> Arduino Nano</li>
-            <li><b>Structure:</b> LEGO base support</li>
-          </ul>
-          <div class="tags"><span class="tag">Arduino Nano</span><span class="tag">12 Servos</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/quadruped-v2.png" alt="Quadrupedal robot v2"></div>
-        <div class="card-body">
-          <h3>Quadrupedal Robot V2</h3>
-          <p>A lightweight four-legged robot using 8 plastic-geared micro servos. The servo choice keeps it light, at the cost of how much weight it can carry.</p>
-          <ul class="spec">
-            <li><b>Motors:</b> 8 plastic-geared micro servos</li>
-            <li><b>Motor power:</b> 7.2 V, 4 A supply</li>
-            <li><b>Logic power:</b> separate 5 V supply</li>
-          </ul>
-          <div class="tags"><span class="tag">8 Servos</span><span class="tag">Dual Power Rails</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/quadruped-v3.png" alt="Quadrupedal robot V3"></div>
-        <div class="card-body">
-          <h3>Quadrupedal Robot V3</h3>
-          <p>8 metal geared servos and an Arduino Nano, with an ultrasonic sensor that determines the distance between the robot and any obstacles coming its way, using an equation I programmed into the code.</p>
-          <ul class="spec">
-            <li><b>Motors:</b> 8 metal-geared servos</li>
-            <li><b>Controller:</b> Arduino Nano</li>
-            <li><b>Sensor:</b> ultrasonic distance</li>
-          </ul>
-          <div class="tags"><span class="tag">Arduino Nano</span><span class="tag">Ultrasonic</span><span class="tag">Obstacle Avoidance</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/leg-segment.png" alt="Stepper motor leg segment"></div>
-        <div class="card-body">
-          <h3>Stepper Leg Segment</h3>
-          <p>A leg segment built using Nema 17 stepper motors and Arduino. The CAD looks slightly different from the actual build because I switched from a 2:1 gear ratio to 9:1 to improve torque. All other parts were 3D printed. The full CAD for my latest quadrupedal robot, at a much greater scale, features 8 BLDC motors controlled by an ODrive V3.6 and an ESP32.</p>
-          <ul class="spec">
-            <li><b>Motors:</b> Nema 17 steppers</li>
-            <li><b>Controller:</b> Arduino</li>
-            <li><b>Parts:</b> fully 3D printed</li>
-          </ul>
-          <div class="tags"><span class="tag">Nema 17</span><span class="tag">3D Printed</span><span class="tag">CAD</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/hexapod.png" alt="The Hexapod"></div>
-        <div class="card-body">
-          <h3>The Hexapod</h3>
-          <p>My one successful hexapod, using 18 servos and an Arduino Mega with a shield for the servos to reduce wiring. Unreliable servo motors and the amount of 3D printing required are why there has only been one.</p>
-          <div class="tags"><span class="tag">Six Legs</span><span class="tag">Servo Control</span></div>
-        </div>
-      </article>
-
-    </div>
-  </div>
+<section id="legged">
+  <div class="sec-head"><span class="no">01</span><h2>Legged Robots</h2><p>Four generations of quadrupeds, a hexapod, and the leg technology behind them.</p></div>
+  <div class="grid" id="grid-legged"></div>
 </section>
 
 <section id="cars">
-  <div class="wrap">
-    <span class="eyebrow">Mobile Robots</span>
-    <h2 class="section-title">PS2 Controlled &amp; Self Driving Cars</h2>
-    <p class="section-sub">A series of Arduino cars, from mecanum-wheel omnidirectional drive to sensor-based obstacle avoidance and four-wheel servo steering.</p>
-    <div class="grid">
-
-      <article class="card">
-        <div class="card-img"><img src="images/ps2-car.png" alt="PS2 controlled mecanum wheel car"></div>
-        <div class="card-body">
-          <h3>PS2 Controlled Car</h3>
-          <p>Built to test controlling 4 motors separately so mecanum wheels could give omnidirectional movement. It worked: the car could move in all directions.</p>
-          <div class="tags"><span class="tag">Mecanum Wheels</span><span class="tag">PS2 Controller</span><span class="tag">Omnidirectional</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/ps2-car-v2.png" alt="PS2 controlled car V2"></div>
-        <div class="card-body">
-          <h3>PS2 Controlled Car V2</h3>
-          <p>A major challenge: heavy-duty motors demanded far more power and made the robot much larger and heavier. It succeeded, and was featured on my YouTube channel.</p>
-          <div class="tags"><span class="tag">Heavy-Duty Motors</span><span class="tag">PS2 Controller</span><span class="tag">YouTube Feature</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/ps2-car-weekend.jpg" alt="Weekend PS2 car build"></div>
-        <div class="card-body">
-          <h3>More PS2 Cars</h3>
-          <p>Another PS2-controlled car, built casually over a weekend with spare time. Sometimes the best builds are the unplanned ones.</p>
-          <div class="tags"><span class="tag">PS2 Controller</span><span class="tag">Weekend Build</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/obstacle-car.png" alt="Obstacle avoiding car"></div>
-        <div class="card-body">
-          <h3>Obstacle Avoiding Car</h3>
-          <p>Built after I became interested in sensors, distance sensors especially. The car drives while sensing and avoiding the obstacles in front of it.</p>
-          <div class="tags"><span class="tag">Distance Sensing</span><span class="tag">Autonomous</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/ps2-servo-car.png" alt="PS2 controlled car with servo steering"></div>
-        <div class="card-body">
-          <h3>PS2 Car With Servo Steering</h3>
-          <p>My final DC motor based car with Arduino and my most complex version yet, using aspects of all my previous cars. PS2 controller, mecanum drive for omnidirectional movement, and 6 servo motors: 4 raise the DC motors to change levels and 2 are pinchers to pick up objects.</p>
-          <ul class="spec">
-            <li><b>Steering:</b> 4 servos, one per wheel</li>
-            <li><b>Drive:</b> DC motors</li>
-            <li><b>Control:</b> PS2 controller</li>
-          </ul>
-          <div class="tags"><span class="tag">4-Wheel Steering</span><span class="tag">Servos</span><span class="tag">DC Motors</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/ir-quadruped.png" alt="IR controlled quadruped"></div>
-        <div class="card-body">
-          <h3>IR Controlled Quadruped</h3>
-          <p>One of my only quadrupedal robots built with infrared remote control instead of a tethered or PS2 link.</p>
-          <div class="tags"><span class="tag">IR Control</span><span class="tag">Quadruped</span></div>
-        </div>
-      </article>
-
-    </div>
-  </div>
+  <div class="sec-head"><span class="no">02</span><h2>PS2 Controlled &amp; Self Driving Cars</h2><p>Mecanum drive, heavy-duty motors, obstacle avoidance, servo steering.</p></div>
+  <div class="grid" id="grid-cars"></div>
 </section>
 
-<section id="projects" class="alt">
-  <div class="wrap">
-    <span class="eyebrow">More Builds</span>
-    <h2 class="section-title">Other Robots &amp; Machines</h2>
-    <p class="section-sub">Assistive technology, automation, and sensing machines, each one a new mechanism or control problem to solve.</p>
-    <div class="grid">
-
-      <article class="card">
-        <div class="card-img"><img src="images/prosthetic-leg.png" alt="Prosthetic leg prototype"></div>
-        <div class="card-body">
-          <h3>The Prosthetic Leg</h3>
-          <p>A prosthetic leg built using 4 DC motors, 2 as the hip joint and 2 for the knee, with an Arduino Uno and 4 push buttons for calibration. I was inspired by a teacher I had in grade 11 who suffered from cerebral palsy, which affected his left leg and caused him to walk with a limp. That inspired me to learn more about prosthetics.</p>
-          <ul class="spec">
-            <li><b>Motors:</b> 4 DC motors, hip and knee</li>
-            <li><b>Controller:</b> Arduino Uno</li>
-            <li><b>Calibration:</b> 4 push buttons</li>
-          </ul>
-          <div class="tags"><span class="tag">Assistive Tech</span><span class="tag">Arduino Uno</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/robotic-arm.png" alt="Robotic arm"></div>
-        <div class="card-body">
-          <h3>Robotic Arm</h3>
-          <p>Built to move small objects from one place to another. This was also the first time I experimented with inverse kinematics.</p>
-          <div class="tags"><span class="tag">Stepper Motors</span><span class="tag">Pick and Place</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/cnc-drawing.png" alt="CNC drawing machine"></div>
-        <div class="card-body">
-          <h3>CNC Drawing Machine</h3>
-          <p>Built once I became more experienced with Arduino and stepper motors. It makes small shapes and drawings once they are programmed into the software.</p>
-          <div class="tags"><span class="tag">CNC</span><span class="tag">Arduino</span><span class="tag">Steppers</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/level-detector.png" alt="Liquid level detector"></div>
-        <div class="card-body">
-          <h3>Liquid Level Detector</h3>
-          <p>A machine that detects different levels of water or another substance, useful for measuring liquid in a container or tank.</p>
-          <div class="tags"><span class="tag">Sensing</span><span class="tag">Automation</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/automatic-garage.png" alt="Automatic garage"></div>
-        <div class="card-body">
-          <h3>Automatic Garage</h3>
-          <p>Senses an approaching car with an ultrasonic sensor and operates the garage automatically.</p>
-          <div class="tags"><span class="tag">Ultrasonic</span><span class="tag">Automation</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/banana-machine.png" alt="Banana cutting machine"></div>
-        <div class="card-body">
-          <h3>Banana Cutting Machine</h3>
-          <p>My first machine-type robot, built as a prototype during COVID-19: a banana cutting machine using 4 DC motors, providing a hands-free fruit cutting experience and clean pieces of fruit.</p>
-          <div class="tags"><span class="tag">4 DC Motors</span><span class="tag">First Machine</span></div>
-        </div>
-      </article>
-
-    </div>
-  </div>
+<section id="machines">
+  <div class="sec-head"><span class="no">03</span><h2>Other Robots &amp; Machines</h2><p>Assistive tech, automation, and sensing machines.</p></div>
+  <div class="grid" id="grid-machines"></div>
 </section>
 
 <section id="cad">
-  <div class="wrap">
-    <span class="eyebrow">Design</span>
-    <h2 class="section-title">Computer Aided Design</h2>
-    <p class="section-sub">Designing in CAD before cutting, printing, or wiring anything: Fusion 360 for simulation, SolidWorks for full robot assemblies.</p>
-    <div class="grid two">
-
-      <article class="card">
-        <div class="card-img"><img src="images/cad-fusion360.png" alt="Fusion 360 CAD project"></div>
-        <div class="card-body">
-          <h3>Fusion 360 CAD Projects</h3>
-          <p>Built to test what I could make through Fusion 360, including a 3D view of one of my old schools. Fusion 360 became surprisingly easy, and I began building all the parts for my robots in it.</p>
-          <div class="tags"><span class="tag">Fusion 360</span><span class="tag">Simulation</span></div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-img"><img src="images/cad-quadruped.png" alt="SolidWorks quadrupedal robot assembly"></div>
-        <div class="card-body">
-          <h3>Quadrupedal Robot CAD</h3>
-          <p>My first whole robot assembly in SolidWorks. Previously I had only used Fusion 360, but my university uses SolidWorks and CATIA, so I learned SolidWorks. A larger scale version of my previous quadruped, using stepper motors instead of servos to provide more torque.</p>
-          <div class="tags"><span class="tag">SolidWorks</span><span class="tag">Full Assembly</span><span class="tag">Stepper Motors</span></div>
-        </div>
-      </article>
-
-    </div>
-  </div>
+  <div class="sec-head"><span class="no">04</span><h2>Computer Aided Design</h2><p>Fusion 360, SolidWorks, and full robot assemblies.</p></div>
+  <div class="grid" id="grid-cad"></div>
 </section>
 
-<section id="teams" class="alt">
-  <div class="wrap">
-    <span class="eyebrow">Team Robotics</span>
-    <h2 class="section-title">Met First Creates (MFC)</h2>
-    <p class="section-sub">At TMU I am an executive member of the Met First Creates design team, contributing to its initiatives since February 2025.</p>
-    <div class="feature">
-      <div class="frame"><img src="images/mfc-team.png" alt="Met First Creates team robot"></div>
-      <div>
-        <h3>Three initiatives, three roles</h3>
-        <p>Met First Creates runs three main initiatives, and I help lead all three.</p>
-        <div class="init-list">
-          <div class="init">
-            <h4>Robot in 3 Days <span>(RI3D)</span></h4>
-            <p>Design and build a fully functional FRC-style robot within three days.</p>
-          </div>
-          <div class="init">
-            <h4>Stage Two <span>Founder</span></h4>
-            <p>The initiative I founded, developing industry-level robots inspired by existing designs. Currently working on a quadrupedal robot modeled after Boston Dynamics' Spot, capable of completing a range of basic tasks.</p>
-          </div>
-          <div class="init">
-            <h4>Take-Off <span>Technical Lead</span></h4>
-            <p>A robotics competition where students form teams of 4 to 6 members and build robots to compete in a predetermined game, such as collecting and transporting blocks.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="feature">
-      <div>
-        <h3>FTC &amp; Peel Skills Robots</h3>
-        <p>In high school I worked with my robotics club on FTC and Peel Skills robots, built to complete tasks given by the event organizers. We were given roughly 4 weeks to build each robot.</p>
-        <div class="tags"><span class="tag">FTC</span><span class="tag">Peel Skills</span><span class="tag">Competition Robotics</span></div>
-      </div>
-      <div class="frame"><img src="images/ftc-robot.jpg" alt="FTC and Peel Skills competition robot"></div>
-    </div>
-
-    <div class="feature">
-      <div class="frame"><img src="images/motorbikes-gokarts.png" alt="Motorbikes and go karts"></div>
-      <div>
-        <h3>Motor Bikes &amp; Go Karts</h3>
-        <p>Projects I work on with my brother, who is studying mechanical engineering. During the process I learned how to weld in most ways, and a lot about engines and how they work.</p>
-        <div class="tags"><span class="tag">Engines</span><span class="tag">Mechanical</span></div>
-      </div>
-    </div>
-    <h3 style="font-size:1.5rem;font-weight:800;margin:3.5rem 0 .5rem;">Met First Creates Gallery</h3>
-    <p class="section-sub">Pictures showcasing my contribution to these initiatives since February 2025.</p>
-    <div class="gallery" style="margin-top:1.6rem;">
-      <figure><img src="images/mfc-1.jpg" alt="Met First Creates project 1"></figure>
-      <figure><img src="images/mfc-2.png" alt="Met First Creates project 2"></figure>
-      <figure><img src="images/mfc-3.jpg" alt="Met First Creates project 3"></figure>
-      <figure><img src="images/mfc-4.jpg" alt="Met First Creates project 4"></figure>
-      <figure><img src="images/mfc-5.jpg" alt="Met First Creates project 5"></figure>
-      <figure><img src="images/mfc-6.jpg" alt="Met First Creates project 6"></figure>
-      <figure><img src="images/mfc-7.jpg" alt="Met First Creates project 7"></figure>
-      <figure><img src="images/mfc-9.png" alt="Met First Creates project 9"></figure>
-    </div>
-    <h3 style="font-size:1.5rem;font-weight:800;margin:3.5rem 0 .5rem;">FTC &amp; Peel Skills Gallery</h3>
-    <div class="gallery" style="margin-top:1.6rem;">
-      <figure><img src="images/ftc-robot.jpg" alt="FTC and Peel Skills robot"></figure>
-      <figure><img src="images/ftc-2.jpg" alt="FTC and Peel Skills robot"></figure>
-      <figure><img src="images/ftc-3.jpg" alt="FTC and Peel Skills robot"></figure>
-    </div>
-  </div>
+<section id="teams">
+  <div class="sec-head"><span class="no">05</span><h2>Team Robotics</h2><p>Met First Creates at TMU since February 2025, plus FTC and Peel Skills.</p></div>
+  <div class="grid" id="grid-teams"></div>
+  <h3 style="margin:3rem 0 1.2rem;font-size:1.4rem;">Met First Creates Gallery</h3>
+  <div class="gallery" id="gal-mfc"></div>
+  <h3 style="margin:3rem 0 1.2rem;font-size:1.4rem;">FTC &amp; Peel Skills Gallery</h3>
+  <div class="gallery" id="gal-ftc"></div>
 </section>
 
 <section id="skills">
-  <div class="wrap">
-    <span class="eyebrow">Toolbox</span>
-    <h2 class="section-title">Skills &amp; Technologies</h2>
-    <div class="skills-grid">
-      <div class="skill">
-        <h3>Controllers &amp; Code</h3>
-        <ul>
-          <li>Arduino Nano &amp; Uno</li>
-          <li>Microcontroller programming</li>
-          <li>PS2 controller integration</li>
-          <li>IR remote control</li>
-          <li>Push-button calibration</li>
-        </ul>
-      </div>
-      <div class="skill">
-        <h3>Motors &amp; Drive</h3>
-        <ul>
-          <li>Servo motors, micro to metal-geared</li>
-          <li>DC motors, including heavy-duty</li>
-          <li>Nema 17 stepper motors</li>
-          <li>Mecanum omnidirectional drive</li>
-          <li>Four-wheel servo steering</li>
-        </ul>
-      </div>
-      <div class="skill">
-        <h3>Sensors &amp; Autonomy</h3>
-        <ul>
-          <li>Ultrasonic distance sensing</li>
-          <li>Obstacle avoidance</li>
-          <li>Liquid level detection</li>
-          <li>Proximity-triggered automation</li>
-        </ul>
-      </div>
-      <div class="skill">
-        <h3>Design &amp; Fabrication</h3>
-        <ul>
-          <li>SolidWorks assemblies</li>
-          <li>Fusion 360 &amp; simulation</li>
-          <li>3D printed parts</li>
-          <li>PVC and rapid prototyping</li>
-          <li>Engine and mechanical work</li>
-        </ul>
-      </div>
-    </div>
+  <div class="sec-head"><span class="no">06</span><h2>Skills &amp; Technologies</h2></div>
+  <div class="skills">
+    <div class="skill"><h3>Controllers &amp; Code</h3><ul><li>Arduino Nano, Uno, Mega</li><li>ESP32</li><li>PS2 and PS4 controller integration</li><li>IR remote control</li><li>Inverse kinematics</li></ul></div>
+    <div class="skill"><h3>Motors &amp; Drive</h3><ul><li>Servo motors, micro to metal gear</li><li>DC motors, including heavy-duty</li><li>Nema 17 stepper motors</li><li>BLDC motors with ODrive</li><li>Mecanum omnidirectional drive</li></ul></div>
+    <div class="skill"><h3>Sensors &amp; Autonomy</h3><ul><li>Ultrasonic distance sensing</li><li>Obstacle avoidance</li><li>Liquid level detection</li><li>Proximity automation</li></ul></div>
+    <div class="skill"><h3>Design &amp; Fabrication</h3><ul><li>SolidWorks assemblies</li><li>Fusion 360 and simulation</li><li>3D printed parts</li><li>Welding</li><li>Engine and mechanical work</li></ul></div>
   </div>
 </section>
 
-<section id="gallery" class="alt">
-  <div class="wrap">
-    <span class="eyebrow">Gallery</span>
-    <h2 class="section-title">More From the Workbench</h2>
-    <p class="section-sub">Miscellaneous project photos from builds along the way.</p>
-    <div class="gallery">
-      <figure><img src="images/misc-1.png" alt="Miscellaneous project 1"></figure>
-      <figure><img src="images/misc-2.png" alt="Miscellaneous project 2"></figure>
-      <figure><img src="images/misc-3.png" alt="Miscellaneous project 3"></figure>
-      <figure><img src="images/misc-4.png" alt="Miscellaneous project 4"></figure>
-      <figure><img src="images/misc-5.png" alt="Miscellaneous project 5"></figure>
-      <figure><img src="images/misc-6.png" alt="Miscellaneous project 6"></figure>
-    </div>
-  </div>
+<section id="gallery">
+  <div class="sec-head"><span class="no">07</span><h2>Miscellaneous Projects</h2><p>More builds from the workbench. Click any picture to enlarge.</p></div>
+  <div class="gallery" id="gal-misc"></div>
 </section>
 
-<section id="contact" class="contact">
-  <div class="wrap">
-    <span class="eyebrow">Contact</span>
-    <h2 class="section-title">Let's build something</h2>
-    <p class="section-sub">Interested in robotics, engineering design teams, or STEM education? I would love to hear from you.</p>
-    <div class="hero-ctas" style="justify-content:center;">
-      <a class="btn" href="mailto:stemworks.toronto@gmail.com">stemworks.toronto@gmail.com</a>
-      <a class="btn ghost" href="https://stemwork.ca" target="_blank" rel="noopener">STEM Works</a>
-    </div>
-  </div>
+<section id="contact">
+  <div class="sec-head"><span class="no">08</span><h2>Contact</h2></div>
+  <p style="color:var(--muted);font-size:1.1rem;max-width:640px;">Interested in robotics, engineering design teams, or STEM education? Reach me at <a href="mailto:stemworks.toronto@gmail.com">stemworks.toronto@gmail.com</a> or through <a href="https://stemwork.ca" target="_blank" rel="noopener">STEM Works</a>.</p>
 </section>
 
-<footer>
-  <div class="footer-in">
-    <span>© 2023 to 2026 Abdul Sheikh. All projects designed and built by Abdul.</span>
-    <span>Toronto Metropolitan University · Met First Creates · STEM Works</span>
-  </div>
-</footer>
+<footer><div class="foot">
+  <span>© 2023 to 2026 Abdul Sheikh</span>
+  <span class="mono">TMU · MET FIRST CREATES · STEM WORKS</span>
+</div></footer>
 
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="close" id="closeBtn" aria-label="Close">✕</button>
+    <img id="mImg" src="" alt="">
+    <div class="body">
+      <div class="cat" id="mCat"></div>
+      <h3 id="mTitle"></h3>
+      <div id="mText"></div>
+      <div class="specs" id="mSpecs"></div>
+      <div class="tags" id="mTags"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const PROJECTS = {
+legged: [
+ {img:'quadruped-mfc.png',cat:'Quadruped · Met First Creates',title:'Quadrupedal Robot, Met First Creates',short:'16 metal gear servos, ESP32, PS4 controller. Roughly 6 weeks to build.',
+  text:['Built with help from Met First Creates, the design team at TMU where I am a technical lead. This quadrupedal robot took roughly 6 weeks to build.','I used 16 metal gear servos and two 20 volt drill batteries, and programmed it to work with an ESP32 and a PS4 controller.'],
+  specs:[['Motors','16 metal gear servos'],['Controller','ESP32'],['Control','PS4 controller'],['Power','Two 20 V drill batteries'],['Build time','Roughly 6 weeks']],
+  tags:['ESP32','PS4','16 Servos','Team Build']},
+ {img:'quadruped-v1.png',cat:'Quadruped · V1',title:'Quadrupedal Robot V1',short:'My first successful quadruped. 12 micro servos, Arduino Nano.',
+  text:['This was my first successful attempt at building a quadrupedal robot.','It uses 12 micro servos and an Arduino Nano, and I used parts of LEGO in order to make a support for the base of the robot.'],
+  specs:[['Motors','12 micro servos'],['Controller','Arduino Nano'],['Structure','LEGO base support']],
+  tags:['Arduino Nano','12 Servos','First Success']},
+ {img:'quadruped-v2.png',cat:'Quadruped · V2',title:'Quadrupedal Robot V2',short:'8 plastic-geared micro servos, separate power rails for motors and logic.',
+  text:['A quadrupedal robot that uses 8 servo motors, plastic-geared micro servos that keep it lightweight.','There is a 7.2 volt 4 amp power supply for the motors and a separate 5 volt power supply for the microcontroller, so motor noise never browns out the logic.'],
+  specs:[['Motors','8 plastic-geared micro servos'],['Motor power','7.2 V, 4 A'],['Logic power','5 V separate supply']],
+  tags:['8 Servos','Dual Power Rails']},
+ {img:'quadruped-v3.png',cat:'Quadruped · V3',title:'Quadrupedal Robot V3',short:'8 metal geared servos, Arduino Nano, ultrasonic obstacle sensing.',
+  text:['A robot I built recently, utilizing 8 metal geared servos and an Arduino Nano as the microcontroller.','It also has an ultrasonic sensor which determines the distance between the robot and any obstacles coming its way, using an equation that I programmed into the code.'],
+  specs:[['Motors','8 metal geared servos'],['Controller','Arduino Nano'],['Sensor','Ultrasonic distance']],
+  tags:['Arduino Nano','Ultrasonic','Sensing']},
+ {img:'leg-segment.png',cat:'Leg Technology',title:'Stepper Leg Segment',short:'Nema 17 steppers, 9:1 gear ratio for torque, fully 3D printed.',
+  text:['A leg segment built using Nema 17 stepper motors and Arduino. The CAD looks slightly different from the actual build because I had to switch from a 2:1 gear ratio to a 9:1 ratio to improve torque.','All the other parts for this leg segment were 3D printed.'],
+  specs:[['Motors','Nema 17 steppers'],['Gear ratio','9:1, changed from 2:1'],['Parts','Fully 3D printed']],
+  tags:['Nema 17','3D Printed','Torque']},
+ {img:'quadruped-full-cad.png',cat:'Leg Technology · CAD',title:'Latest Quadruped, Full CAD',short:'Much greater scale. 8 BLDC motors, ODrive V3.6, ESP32.',
+  text:['The full CAD for my latest quadrupedal robot, of a much greater scale than any of my previous robots.','This quadrupedal robot features 8 BLDC motors which are controlled by an ODrive V3.6 and an ESP32.'],
+  specs:[['Motors','8 BLDC motors'],['Motor control','ODrive V3.6'],['Controller','ESP32']],
+  tags:['BLDC','ODrive','ESP32','Large Scale']},
+ {img:'hexapod.png',cat:'Hexapod',title:'The Hexapod',short:'18 servos, Arduino Mega with servo shield. My one successful hexapod.',
+  text:['During my time building robots I only ever made one successful hexapod, and the reason is unreliable servo motors and the amount of 3D printing required.','This robot used 18 servos and an Arduino Mega with a shield for the servos to reduce the amount of wiring.'],
+  specs:[['Motors','18 servos'],['Controller','Arduino Mega'],['Wiring','Servo shield']],
+  tags:['18 Servos','Arduino Mega','Six Legs']},
+ {img:'ir-quadruped.png',cat:'Quadruped · IR',title:'IR Controlled Quadruped',short:'One of my only quadrupeds built with infrared control.',
+  text:['This was one of my only quadrupedal robots that I built with an IR control, driven from a handheld infrared remote.'],
+  specs:[['Control','Infrared remote']],
+  tags:['IR Control','Quadruped']}
+],
+cars: [
+ {img:'ps2-car.png',cat:'Robot Car',title:'PS2 Controlled Car',short:'Test bed for mecanum drive. Four motors controlled separately.',
+  text:['I built this robot as a test to see if I could control 4 motors separately in order to use a mecanum drive train for the car.','This proved to be a success and I began working on other cars.'],
+  specs:[['Drive','Mecanum, omnidirectional'],['Motors','4, independently controlled'],['Control','PS2 controller']],
+  tags:['Mecanum','PS2']},
+ {img:'ps2-car-v2.png',cat:'Robot Car · V2',title:'PS2 Controlled Car V2',short:'Heavy-duty motors, more voltage, much bigger robot. Featured on YouTube.',
+  text:['This robot was a major challenge for me because I decided to use heavy duty motors which required more voltage.','This robot also became a success and therefore landed a place on my YouTube channel.'],
+  specs:[['Motors','Heavy-duty DC'],['Control','PS2 controller']],
+  tags:['Heavy-Duty','YouTube Feature']},
+ {img:'ps2-car-weekend.jpg',cat:'Robot Car',title:'More PS2 Cars',short:'Built on a random weekend with spare time and motivation.',
+  text:['Yet another PS2 controlled car. This one was built on a random weekend when I found myself with some spare time and the motivation to build something.'],
+  specs:[['Control','PS2 controller']],
+  tags:['Weekend Build','PS2']},
+ {img:'obstacle-car.png',cat:'Robot Car · Autonomous',title:'Obstacle Avoiding Car',short:'Distance sensors fascinated me, so I built a car that uses them.',
+  text:['This car is one I built after getting into sensors. I find distance sensors fascinating and I wanted to learn how they worked, and this car worked perfectly, driving while avoiding the obstacles in front of it.'],
+  specs:[['Sensing','Distance sensors'],['Behaviour','Obstacle avoidance']],
+  tags:['Autonomous','Sensors']},
+ {img:'ps2-servo-car.png',cat:'Robot Car · Final',title:'PS2 Car With Servos',short:'My most complex car: mecanum drive, level-changing servos, pinchers.',
+  text:['This was my final DC motor based car with Arduino, and my most complex version yet. I utilized aspects of all my previous cars in order to create this one.','It uses a PS2 controller to move and has a mecanum drive, which means it is omnidirectional. It also uses 6 servo motors: 4 raise the DC motors to make the robot change levels, and the other 2 are used as pinchers to pick up objects.'],
+  specs:[['Drive','Mecanum, omnidirectional'],['Servos','6: 4 level change, 2 pinchers'],['Control','PS2 controller']],
+  tags:['Most Complex','Pinchers','Mecanum']}
+],
+machines: [
+ {img:'prosthetic-leg.png',cat:'Assistive Technology',title:'The Prosthetic Leg',short:'4 DC motors, hip and knee. Inspired by a grade 11 teacher.',
+  text:['Here is a prosthetic leg I built using 4 DC motors. It has 2 DC motors as the hip joint and 2 for the knee.','I was inspired to build this prosthetic because of a teacher I had in grade 11 who suffered from cerebral palsy, which affected his left leg and caused him to walk with a limp. That inspired me to learn more about prosthetics.','This robot uses an Arduino Uno and 4 push buttons for calibration.'],
+  specs:[['Motors','4 DC: 2 hip, 2 knee'],['Controller','Arduino Uno'],['Calibration','4 push buttons']],
+  tags:['Assistive Tech','Arduino Uno']},
+ {img:'robotic-arm.png',cat:'Manipulator',title:'Robotic Arm',short:'Moves small objects. My first experiment with inverse kinematics.',
+  text:['This is a robotic arm I built to move small objects from one place to another. This was also the first time I experimented with inverse kinematics.'],
+  specs:[['Control','Inverse kinematics']],
+  tags:['Inverse Kinematics','Pick and Place']},
+ {img:'cnc-drawing.png',cat:'Machine',title:'CNC Drawing Machine',short:'Draws programmed shapes. Built once I knew Arduino and steppers.',
+  text:['This is a CNC drawing machine that I built once I became more experienced with Arduino and stepper motors. It makes small shapes and drawings once they are programmed into the software.'],
+  specs:[['Controller','Arduino'],['Motors','Stepper motors']],
+  tags:['CNC','Steppers']},
+ {img:'level-detector.png',cat:'Sensing Machine',title:'Liquid Level Detector',short:'Detects levels of water or any substance, with real applications.',
+  text:['This is a machine that detects different levels of water or any substance. This can be useful for many real life applications, like measuring liquid in a container or tank.'],
+  specs:[['Function','Level detection']],
+  tags:['Sensing','Automation']},
+ {img:'automatic-garage.png',cat:'Automation',title:'Automatic Garage',short:'Ultrasonic sensor detects an approaching car and opens the garage.',
+  text:['Here is an automatic garage that senses the presence of a car approaching it with the use of an ultrasonic sensor, and operates automatically.'],
+  specs:[['Sensor','Ultrasonic']],
+  tags:['Ultrasonic','Automation']},
+ {img:'banana-machine.png',cat:'Machine · First',title:'Banana Cutting Machine',short:'My first machine-type robot. 4 DC motors, hands-free fruit cutting.',
+  text:['This was my first machine-type robot. It is a banana cutting machine that uses 4 DC motors, built as a prototype due to COVID-19.','It provides a hands-free fruit cutting experience which gives the user clean pieces of fruit.'],
+  specs:[['Motors','4 DC motors']],
+  tags:['First Machine','COVID Prototype']}
+],
+cad: [
+ {img:'cad-school-1.png',cat:'CAD · Fusion 360',title:'Fusion 360 School Model',short:'A 3D view of one of my old schools, built to learn Fusion 360.',
+  text:['These three images are from the same project. I wanted to test out the things I could make through Fusion 360 and decided to build a 3D view of one of my old schools.','Using Fusion 360 became surprisingly easy, and once I got used to it I began building all the parts for my robots in Fusion 360.'],
+  specs:[['Software','Fusion 360']],
+  tags:['Fusion 360','3D Modelling']},
+ {img:'cad-quadruped.png',cat:'CAD · SolidWorks',title:'Quadrupedal Robot CAD',short:'My first whole robot assembly in SolidWorks. Stepper motors for torque.',
+  text:['This was my first time making a whole assembly for a robot on SolidWorks. Previously I had only used Fusion 360, but due to my university only using SolidWorks and CATIA I was sort of forced to learn SolidWorks.','This robot is a larger scale version of my previous one, using stepper motors instead of servos to provide more torque.'],
+  specs:[['Software','SolidWorks'],['Motors','Stepper motors']],
+  tags:['SolidWorks','Full Assembly']},
+ {img:'leg-cad.png',cat:'CAD · Leg Design',title:'Leg Segment CAD',short:'Transparent plates and gear train, designed before printing.',
+  text:['The CAD design for the stepper leg segment. The design changed during the build, switching from a 2:1 gear ratio to 9:1 to improve torque, with all other parts 3D printed.'],
+  specs:[['Gear ratio','9:1 final']],
+  tags:['CAD','Gear Design']}
+],
+teams: [
+ {img:'mfc-team.png',cat:'Met First Creates · TMU',title:'Met First Creates (MFC)',short:'Executive member. Founder of Stage Two, technical lead for Take-Off.',
+  text:['At TMU, I am an executive member of the design team Met First Creates (MFC). Our team currently runs three main initiatives.','Robot in 3 Days (RI3D): design and build a fully functional FRC-style robot within just three days. Stage Two, the initiative I founded, focuses on developing industry-level robots inspired by existing designs, currently a quadrupedal robot modeled after Boston Dynamics\' Spot. Take-Off, where I serve as technical lead, is a robotics competition where students form teams of 4 to 6 members and build robots to compete in a predetermined game, such as collecting and transporting blocks.','The gallery below showcases my contribution to these initiatives since February 2025.'],
+  specs:[['Role','Executive member'],['Founded','Stage Two'],['Lead','Take-Off technical lead'],['Since','February 2025']],
+  tags:['TMU','Design Team','Leadership']},
+ {img:'ftc-robot.jpg',cat:'Competition Robotics',title:'FTC & Peel Skills Robots',short:'High school robotics club. Roughly 4 weeks to build each robot.',
+  text:['Here are some FTC and Peel Skills robots I worked on in high school with my robotics club. These robots were meant to complete tasks given to us by the event organizers.','We were given roughly 4 weeks to build each of the robots.'],
+  specs:[['Build window','Roughly 4 weeks each']],
+  tags:['FTC','Peel Skills','Teamwork']},
+ {img:'motorbikes-gokarts.png',cat:'Mechanical Projects',title:'Motor Bikes & Go Karts',short:'Engine projects that taught me welding and how engines work.',
+  text:['These are projects that I worked on. During the process of building these I learned how to weld in most ways, and I also learned a lot about engines and how they work.'],
+  specs:[['Skills','Welding, engines']],
+  tags:['Engines','Welding','Mechanical']}
+]
+};
+
+const overlay=document.getElementById('overlay');
+function openModal(p){
+  document.getElementById('mImg').src=p.img;
+  document.getElementById('mImg').alt=p.title;
+  document.getElementById('mCat').textContent=p.cat;
+  document.getElementById('mTitle').textContent=p.title;
+  document.getElementById('mText').innerHTML=p.text.map(t=>'<p>'+t+'</p>').join('');
+  document.getElementById('mSpecs').innerHTML=(p.specs||[]).map(s=>'<div><b>'+s[0]+'</b>'+s[1]+'</div>').join('');
+  document.getElementById('mTags').innerHTML=(p.tags||[]).map(t=>'<span class="tag">'+t+'</span>').join('');
+  overlay.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){overlay.classList.remove('open');document.body.style.overflow='';}
+document.getElementById('closeBtn').onclick=closeModal;
+overlay.addEventListener('click',e=>{if(e.target===overlay)closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+
+for(const [key,list] of Object.entries(PROJECTS)){
+  const grid=document.getElementById('grid-'+key);
+  list.forEach(p=>{
+    const b=document.createElement('button');
+    b.className='card';
+    b.innerHTML='<img src="'+p.img+'" alt="'+p.title+'" loading="lazy"><div class="body"><div class="cat">'+p.cat+'</div><h3>'+p.title+'</h3><p>'+p.short+'</p><span class="more">VIEW DETAILS →</span></div>';
+    b.onclick=()=>openModal(p);
+    grid.appendChild(b);
+  });
+}
+function gallery(id,files,label){
+  const g=document.getElementById(id);
+  files.forEach((f,i)=>{
+    const im=document.createElement('img');
+    im.src=f; im.alt=label+' '+(i+1); im.loading='lazy';
+    im.onclick=()=>openModal({img:f,cat:label,title:label+' '+(i+1),text:[],specs:[],tags:[]});
+    g.appendChild(im);
+  });
+}
+gallery('gal-mfc',['mfc-1.jpg','mfc-2.png','mfc-3.jpg','mfc-4.jpg','mfc-5.jpg','mfc-6.jpg','mfc-7.jpg','mfc-9.png'],'Met First Creates');
+gallery('gal-ftc',['ftc-robot.jpg','ftc-2.jpg','ftc-3.jpg'],'FTC & Peel Skills');
+gallery('gal-misc',['misc-1.png','misc-2.png','misc-3.png','misc-4.png','misc-5.png','misc-6.png','quadruped-outdoor.png','leg-hand.png','gokart-1.png','cad-school-2.png','cad-school-3.png','cad-fusion360.png'],'Miscellaneous Project');
+</script>
 </body>
 </html>
