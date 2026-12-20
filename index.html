@@ -119,14 +119,18 @@
   <div class="about">
     <div>
       <p>I am an engineering student at Toronto Metropolitan University (TMU) and an executive member of the Met First Creates design team. Outside the team I design and build my own robots: legged robots that walk on servo and stepper motors, cars that drive themselves around obstacles, and machines that sense and react to the world.</p>
-      <p>I also founded STEM Works, bringing hands-on robotics and engineering workshops to students ages 8 to 18 across Ontario, led by university engineering students.</p>
+      <p>I am the founder of <b>STEM Works</b>, a student-led engineering education initiative run by TMU students under Enactus TMU. Since September 2025 we have delivered hands-on robotics, coding, and engineering workshops to students ages 8 to 18 at schools, libraries, and community organizations across Ontario, reaching more than 500 students.</p>
+      <p>Our programs run as One Off Workshops, a Six Week Robotics Workshop Series, semester, and year-long series, where students design, build, and program robots including line-following cars, robotic arms, and quadrupedal robots, finishing with a competition and showcase. Partners include Toronto Public Library, WoodGreen, Pickering High School, and Great Lakes College of Toronto. More at <a href="https://stemwork.ca" target="_blank" rel="noopener">stemwork.ca</a>.</p>
     </div>
     <div class="roles">
+      <div class="role"><h3>STEM Works <span>FOUNDER</span></h3><p>Student-led engineering education initiative under Enactus TMU, delivering hands-on robotics workshops to students ages 8 to 18 at schools, libraries, and community organizations across Ontario.</p></div>
       <div class="role"><h3>Stage Two <span>FOUNDER</span></h3><p>Industry-level robots inspired by Boston Dynamics' Spot, currently a quadrupedal robot capable of completing a range of basic tasks.</p></div>
       <div class="role"><h3>Take-Off <span>TECHNICAL LEAD</span></h3><p>A robotics competition where students form teams of 4 to 6 and build robots to compete in a predetermined game.</p></div>
       <div class="role"><h3>Robot in 3 Days <span>RI3D</span></h3><p>Design and build a fully functional FRC-style robot within just three days.</p></div>
     </div>
   </div>
+  <h3 style="margin:3rem 0 1.2rem;font-size:1.4rem;">STEM Works Workshops</h3>
+  <div class="gallery" id="gal-stemworks"></div>
 </section>
 
 <section id="legged">
@@ -303,11 +307,7 @@ teams: [
  {img:'ftc-robot.jpg',cat:'Competition Robotics',title:'FTC & Peel Skills Robots',short:'High school robotics club. Roughly 4 weeks to build each robot.',
   text:['Here are some FTC and Peel Skills robots I worked on in high school with my robotics club. These robots were meant to complete tasks given to us by the event organizers.','We were given roughly 4 weeks to build each of the robots.'],
   specs:[['Build window','Roughly 4 weeks each']],
-  tags:['FTC','Peel Skills','Teamwork']},
- {img:'motorbikes-gokarts.png',cat:'Mechanical Projects',title:'Motor Bikes & Go Karts',short:'Engine projects that taught me welding and how engines work.',
-  text:['These are projects that I worked on. During the process of building these I learned how to weld in most ways, and I also learned a lot about engines and how they work.'],
-  specs:[['Skills','Welding, engines']],
-  tags:['Engines','Welding','Mechanical']}
+  tags:['FTC','Peel Skills','Teamwork']}
 ]
 };
 
@@ -355,9 +355,10 @@ function gallery(id,files,label){
     g.appendChild(im);
   });
 }
+gallery('gal-stemworks',['Screenshot 2026-06-25 144214 (1).jpg', 'Screenshot 2026-06-25 144030 (1).jpg', 'Screenshot 2026-06-25 141935 (1).jpg', 'Screenshot 2026-06-25 124731 (1).jpg', 'Screenshot 2026-01-18 161028 (1).jpg', 'Screenshot 2026-01-18 160758 (1).jpg', 'Screenshot 2026-01-18 160310 (1).jpg'],'STEM Works Workshop');
 gallery('gal-mfc',['mfc-1.jpg','mfc-2.png','mfc-3.jpg','mfc-4.jpg','mfc-5.jpg','mfc-6.jpg','mfc-7.jpg','mfc-9.png'],'Met First Creates');
 gallery('gal-ftc',['ftc-robot.jpg','ftc-2.jpg','ftc-3.jpg'],'FTC & Peel Skills');
-gallery('gal-misc',['misc-1.png','misc-2.png','misc-3.png','misc-4.png','misc-5.png','misc-6.png','quadruped-outdoor.png','leg-hand.png','gokart-1.png','cad-school-2.png','cad-school-3.png','cad-fusion360.png'],'Miscellaneous Project');
+gallery('gal-misc',['misc-1.png','misc-2.png','misc-3.png','misc-4.png','misc-5.png','misc-6.png','quadruped-outdoor.png','leg-hand.png','cad-school-2.png','cad-school-3.png','cad-fusion360.png'],'Miscellaneous Project');
 </script>
 </body>
 </html>
